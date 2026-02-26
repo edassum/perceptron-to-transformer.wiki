@@ -20,3 +20,6 @@
 | Echo State Networks (ESN) | RNN Variants | Fast time series | ⚠️ Rare | LSTM, Transformers | Experimental forecasting |
 | Self-Organizing Maps (SOM) | Unsupervised / Topological | Visualization, clustering | ❌ Obsolete | UMAP, t-SNE | Data visualization |
 | Neuro-Symbolic Models | Hybrid Systems | Logic + learning | ⚠️ Emerging | LLMs + Tools / Rules Engines | Explainable AI |
+
+** References
+[NN Zoo](https://www.asimovinstitute.org/neural-network-zoo/)
